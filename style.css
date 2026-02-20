@@ -1,0 +1,103 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: white;
+    margin: 0;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+}
+
+.add-habit {
+    display: flex;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+input {
+    flex: 1;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    font-size: 16px;
+}
+
+button {
+    padding: 12px 20px;
+    background: #22c55e;
+    border: none;
+    border-radius: 8px;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.habit-list {
+    display: grid;
+    gap: 10px;
+}
+
+.habit {
+    background: #1e293b;
+    padding: 15px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.complete {
+    background: #16a34a !important;
+}
+
+.calendar {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 6px;
+    margin-top: 20px;
+}
+
+.day {
+    width: 100%;
+    padding-top: 100%;
+    position: relative;
+    background: #1e293b;
+    border-radius: 4px;
+}
+
+.day span {
+    position: absolute;
+    top: 5px;
+    left: 5px;
+    font-size: 10px;
+}
+
+.level-1 {
+    background: #14532d;
+}
+
+.level-2 {
+    background: #22c55e;
+}
+
+.level-3 {
+    background: #4ade80;
+}
+
+.level-4 {
+    background: #86efac;
+}
+
+.stats {
+    margin-top: 30px;
+    background: #1e293b;
+    padding: 15px;
+    border-radius: 10px;
+}

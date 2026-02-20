@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Habit Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Habit Tracker</h1>
+            <p>Build consistency everyday 🔥</p>
+        </header>
+
+        <section class="add-habit">
+            <input type="text" id="habitInput" placeholder="Enter new habit">
+            <button onclick="addHabit()">Add</button>
+        </section>
+
+        <section id="habitList" class="habit-list"></section>
+
+        <section class="stats">
+            <h2>Statistics</h2>
+            <p>Total Habits: <span id="totalHabits">0</span></p>
+            <p>Today's Completed: <span id="todayDone">0</span></p>
+            <p>Current Streak: <span id="streak">0</span> days 🔥</p>
+        </section>
+
+        <section>
+            <h2>Monthly Activity</h2>
+            <div id="calendar" class="calendar"></div>
+        </section>
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
